@@ -4602,4 +4602,9 @@
   }
 </style>
 </body>
+<style>
+  body > *:not(.app-container):not(.sidebar):not(.main-content):not(.toast):not(script):not(style) {
+      display: none !important;
+  }
+</style>
 </html>
